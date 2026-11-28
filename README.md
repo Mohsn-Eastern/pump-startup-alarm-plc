@@ -12,9 +12,12 @@ When a run command is active:
 
 - Confirm startup when flow exceeds `0.001 m³/s` (`1 L/s`).
 - Raise a start-failure alarm if sufficient flow is not established within `6 s`.
-- Keep the result latched until the run command is cleared.
+- Keep the detected outcome active for the remainder of the start attempt.
 
-The threshold and timeout are provisional engineering settings used for verification.
+The 1 L/s flow-confirmation threshold and 6 s startup timeout are verification setpoints selected to exercise the PLC logic against the supplied simulation traces. 
+They were not derived from a specific pump curve, manufacturer operating envelope, process safety requirement, flow-instrument specification or commissioning data. 
+Deployment setpoints must be established for the actual pump, drive, piping system, process conditions and flow instrument.
+
 
 ## Test results
 
