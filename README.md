@@ -13,7 +13,6 @@ When a run command is active:
 - Confirm startup when flow exceeds `0.001 m³/s` (`1 L/s`).
 - Raise a start-failure alarm if sufficient flow is not established within `6 s`.
 - Keep the result latched until the run command is cleared.
-- Reset the timer when the command is cancelled.
 
 The threshold and timeout are provisional engineering settings used for verification.
 
